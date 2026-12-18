@@ -1,0 +1,5 @@
+adm_crop_data_raw_BJ.csv filter=lfs diff=lfs merge=lfs -text
+adm_crop_data_raw_ET.csv filter=lfs diff=lfs merge=lfs -text
+adm_crop_data_raw_NE.csv filter=lfs diff=lfs merge=lfs -text
+adm_crop_data_raw_SO.csv filter=lfs diff=lfs merge=lfs -text
+adm_crop_data_raw_ZW.csv filter=lfs diff=lfs merge=lfs -text

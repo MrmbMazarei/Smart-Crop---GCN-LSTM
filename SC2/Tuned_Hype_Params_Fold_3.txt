@@ -1,0 +1,16 @@
+Best trial value: 0.0043120174668729305
+num_gc_layers: 2
+num_lstm_layers: 1
+gc_layer_0: 100
+gc_layer_1: 20
+lstm_layer_0: 210
+gc_activation_0: gelu
+gc_activation_1: gelu
+lstm_activation_0: tanh
+lr: 0.0038760651845111053
+loss_function: huber_loss
+optimizer: adam
+adam_beta_1: 0.8728956256869495
+adam_beta_2: 0.9467741958021209
+batch_size: 128
+dropout: 0.2848560890272841
